@@ -1,25 +1,27 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.coverage
-.tox/
-.mypy_cache/
-*.egg-info/
-dist/
-build/
 
 # IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
 # Local development
+# OS
+# Python
+*$py.class
+*.egg-info/
+*.lognode_modules/
+*.py[cod]
+*.pyc
+*.swo
+*.swp
+.DS_Store
+.coverage
 .env
-*.log
+.env.*
+.idea/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.venv/
+.vscode/
+Thumbs.db
+__pycache__/
+build/
+dist/
+dist/*.tmp
