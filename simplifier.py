@@ -11,7 +11,6 @@ Education only. This tool never provides medical advice or diagnosis.
 import argparse
 import json
 import sys
-import urllib.error
 import urllib.request
 
 DEFAULT_ENDPOINT = "http://localhost:11434/v1"
